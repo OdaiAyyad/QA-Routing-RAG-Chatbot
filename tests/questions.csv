@@ -1,0 +1,77 @@
+split,type,expected,question
+tune,answerable,1,I can't remember my password
+tune,answerable,2,What can I do if I don't know my username anymore?
+tune,answerable,4,I want to add an extra security step when signing in
+tune,answerable,5,The app opens to a blank white page on my phone
+tune,answerable,6,My lesson video won't show up
+tune,answerable,11,What is this LH-08 error on remote desktop?
+tune,answerable,13,My Mac refuses to open the application
+tune,answerable,15,Where can I see my device ID?
+tune,answerable,25,Why should we retest old features after a change?
+tune,answerable,26,Explain what a test case is
+tune,answerable,29,How is quality assurance different from quality control?
+tune,answerable,32,When are you open?
+tune,answerable,35,Can I get my money back?
+tune,answerable,37,Can I pay with PayPal or a credit card?
+tune,answerable,38,I want to stop being charged every month
+tune,answerable,43,How can I sign up for a class?
+tune,answerable,45,Do I receive a certificate when I finish?
+tune,answerable,47,I need to use a different email on my account
+tune,answerable,48,Please tell me how to close my account permanently
+tune,answerable,12,After updating Windows the program won't start
+test,answerable,1,Steps to change a forgotten password
+test,answerable,3,It keeps saying my login details are wrong
+test,answerable,4,How can I turn on two step verification?
+test,answerable,6,Clicking a lesson shows nothing instead of the video
+test,answerable,7|50,Why does the app keep freezing?
+test,answerable,8,My antivirus won't let me install the program
+test,answerable,9,The desktop program just keeps loading forever
+test,answerable,14,What does error code LH-03 mean?
+test,answerable,16|23,What should I write when I report a problem?
+test,answerable,19,I was charged twice for one order
+test,answerable,22,Is a defect the same thing as a bug?
+test,answerable,27,Any tips for writing better test cases?
+test,answerable,28,How do we measure how much of the code is tested?
+test,answerable,33,What do you do with my personal information?
+test,answerable,36,I'd like to move to a premium plan
+test,answerable,39,Is there a cheaper price for students?
+test,answerable,41,Can I get a copy of all my data?
+test,answerable,44,Where do I get the PDFs for my course?
+test,answerable,46,I want to edit the name on my profile
+test,answerable,49,Will this work on my old computer?
+tune,missing,,What is mutation testing?
+tune,missing,,How do I connect the platform to Slack?
+tune,missing,,Can I turn on subtitles in videos?
+tune,missing,,How do I change the app language to Arabic?
+tune,missing,,How do I invite my teammates to my account?
+tune,missing,,How do I merge two accounts into one?
+tune,missing,,Is there a public API for developers?
+tune,missing,,How do I run a load test with JMeter?
+tune,missing,,Can I change the video playback speed?
+tune,missing,,How do I schedule a live session with an instructor?
+test,missing,,What is exploratory testing?
+test,missing,,Does the platform support single sign-on with Okta?
+test,missing,,How do I set up a CI pipeline for our tests?
+test,missing,,How can I transfer my subscription to a friend?
+test,missing,,Why is there no sound on my Bluetooth headphones?
+test,missing,,How do I enable parental controls?
+test,missing,,How do I block another user?
+test,missing,,Can I switch the website to dark mode?
+test,missing,,How do I write a Selenium script?
+test,missing,,Where can I see my login history?
+tune,chitchat,,Hi there
+tune,chitchat,,How are you today?
+tune,chitchat,,Good morning!
+tune,chitchat,,Thanks a lot
+test,chitchat,,Hello
+test,chitchat,,What's up?
+test,chitchat,,Have a nice day
+test,chitchat,,Nice to meet you
+tune,offtopic,,What's the weather like tomorrow?
+tune,offtopic,,Who won the football match last night?
+tune,offtopic,,Give me a recipe for pancakes
+tune,offtopic,,How do I fix my printer?
+test,offtopic,,What is the capital of Japan?
+test,offtopic,,Recommend a movie for tonight
+test,offtopic,,How do I change a flat tire?
+test,offtopic,,Write me a poem about the sea
